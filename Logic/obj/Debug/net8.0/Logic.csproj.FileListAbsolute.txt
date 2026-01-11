@@ -1,0 +1,11 @@
+/home/vinicius-mendonca/dev/CodewarsDemo/Logic/bin/Debug/net8.0/Logic.deps.json
+/home/vinicius-mendonca/dev/CodewarsDemo/Logic/bin/Debug/net8.0/Logic.dll
+/home/vinicius-mendonca/dev/CodewarsDemo/Logic/bin/Debug/net8.0/Logic.pdb
+/home/vinicius-mendonca/dev/CodewarsDemo/Logic/obj/Debug/net8.0/Logic.GeneratedMSBuildEditorConfig.editorconfig
+/home/vinicius-mendonca/dev/CodewarsDemo/Logic/obj/Debug/net8.0/Logic.AssemblyInfoInputs.cache
+/home/vinicius-mendonca/dev/CodewarsDemo/Logic/obj/Debug/net8.0/Logic.AssemblyInfo.cs
+/home/vinicius-mendonca/dev/CodewarsDemo/Logic/obj/Debug/net8.0/Logic.csproj.CoreCompileInputs.cache
+/home/vinicius-mendonca/dev/CodewarsDemo/Logic/obj/Debug/net8.0/Logic.dll
+/home/vinicius-mendonca/dev/CodewarsDemo/Logic/obj/Debug/net8.0/refint/Logic.dll
+/home/vinicius-mendonca/dev/CodewarsDemo/Logic/obj/Debug/net8.0/Logic.pdb
+/home/vinicius-mendonca/dev/CodewarsDemo/Logic/obj/Debug/net8.0/ref/Logic.dll
